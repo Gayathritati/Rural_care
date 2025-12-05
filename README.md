@@ -2,7 +2,7 @@
 
 ## Documentation
 
-📄 [Click here to access the Rural Care Documentation](https://tinyurl.com/RURAL-CARE-APP-REPORT)
+📄 [Click here to access the Rural Care Documentation](https://tinyurl.com/5a7mtyvk)
 
 ## Description
 RURAL CARE is an Android application aimed at improving healthcare accessibility and management for rural areas. It provides features such as accessing medical resources, and enhancing communication between healthcare providers and patients.
